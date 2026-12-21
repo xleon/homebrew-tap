@@ -1,9 +1,9 @@
 class Lastre < Formula
   desc "Menu bar system monitor, developer disk cleaner and AI usage meter"
   homepage "https://github.com/xleon/Lastre"
-  url "https://github.com/xleon/Lastre/archive/refs/tags/v0.2.1.tar.gz"
+  url "https://github.com/xleon/Lastre/archive/refs/tags/v0.2.2.tar.gz"
   # url and sha256 are updated by the Release workflow in xleon/Lastre on every v* tag.
-  sha256 "261785d415bd43f835354e383a9004c1274659d5f7802cb624b9cb9f42a29da4"
+  sha256 "04b0dfc2bf63b1ac35d6179c567631377ae9c57a313e8459e025b40fce50c096"
   license "MIT"
   head "https://github.com/xleon/Lastre.git", branch: "main"
 
