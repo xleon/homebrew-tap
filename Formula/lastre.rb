@@ -1,5 +1,5 @@
 class Lastre < Formula
-  desc "Menu bar system monitor, developer disk cleaner and Claude usage meter"
+  desc "Menu bar system monitor, developer disk cleaner and AI usage meter"
   homepage "https://github.com/xleon/Lastre"
   url "https://github.com/xleon/Lastre/archive/refs/tags/v0.2.0.tar.gz"
   # url and sha256 are updated by the Release workflow in xleon/Lastre on every v* tag.
