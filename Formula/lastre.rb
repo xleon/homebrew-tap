@@ -23,7 +23,8 @@ class Lastre < Formula
       system "scripts/bundle.sh", "--version", app_version, "--output", buildpath/"dist", "--disable-sandbox"
     end
     prefix.install "dist/Lastre.app"
-    # Makes ~/Applications/Lastre.app, a launcher for Spotlight and Launchpad that opens the opt path.
+    # Makes or removes ~/Applications/Lastre.app, the Spotlight and Launchpad launcher that opens the
+    # opt path. The app makes it itself on first run; this is for doing it by hand.
     bin.install "scripts/lastre-launcher"
   end
 
@@ -39,9 +40,11 @@ class Lastre < Formula
       Lastre.app is in:
         #{opt_prefix}/Lastre.app
 
-      To find it in Spotlight and Launchpad, add a launcher to ~/Applications
-      (once; it keeps working after upgrades):
-        lastre-launcher
+      The first time it opens, Lastre adds a launcher to ~/Applications so
+      Spotlight and Launchpad find it; it keeps working after upgrades. Turn it
+      off in Settings, or manage it by hand:
+        lastre-launcher           # add it
+        lastre-launcher --remove  # remove it
 
       If you made the Finder alias that earlier versions suggested, remove it:
       it stops working after an upgrade.
