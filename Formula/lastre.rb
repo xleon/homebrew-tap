@@ -8,7 +8,7 @@ class Lastre < Formula
   head "https://github.com/xleon/Lastre.git", branch: "main"
 
   # The Command Line Tools are not enough: they lack the SwiftUI macro plugins and xcstringstool.
-  depends_on xcode: ["16.3", :build]
+  depends_on xcode: ["26.0", :build]
   depends_on :macos
 
   on_macos do
