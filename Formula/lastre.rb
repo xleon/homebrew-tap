@@ -3,7 +3,7 @@ class Lastre < Formula
   homepage "https://github.com/xleon/Lastre"
   url "https://github.com/xleon/Lastre/archive/refs/tags/v0.1.0.tar.gz"
   # Placeholder until the first release: the Release workflow in xleon/Lastre fills in url and sha256.
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "f995b77c1e4e35a56d7f26274c489bb1890442d9048ab410af1e55b3f66d2d07"
   license "MIT"
   head "https://github.com/xleon/Lastre.git", branch: "main"
 
