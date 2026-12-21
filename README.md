@@ -4,6 +4,8 @@ Homebrew formulae by xleon.
 
 ## Lastre
 
+![Lastre: the popover and its expanded sections](https://raw.githubusercontent.com/xleon/Lastre/main/docs/images/overview.png)
+
 A macOS menu bar app for developers: a system monitor, a cleaner for simulators, DerivedData and worktrees, and Claude subscription usage. See [xleon/Lastre](https://github.com/xleon/Lastre).
 
 ```sh
