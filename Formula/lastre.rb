@@ -23,6 +23,8 @@ class Lastre < Formula
       system "scripts/bundle.sh", "--version", app_version, "--output", buildpath/"dist", "--disable-sandbox"
     end
     prefix.install "dist/Lastre.app"
+    # Makes ~/Applications/Lastre.app, a launcher for Spotlight and Launchpad that opens the opt path.
+    bin.install "scripts/lastre-launcher"
   end
 
   # Open at login through launchd with the stable opt path: the app's own login item would point at
@@ -37,9 +39,13 @@ class Lastre < Formula
       Lastre.app is in:
         #{opt_prefix}/Lastre.app
 
-      To find it in Spotlight and Launchpad, add an alias to /Applications
+      To find it in Spotlight and Launchpad, add a launcher to ~/Applications
       (once; it keeps working after upgrades):
-        osascript -e 'tell application "Finder" to make alias file to POSIX file "#{opt_prefix}/Lastre.app" at POSIX file "/Applications" with properties {name:"Lastre.app"}'
+        lastre-launcher
+
+      If you made the Finder alias that earlier versions suggested, remove it:
+      it stops working after an upgrade.
+        rm /Applications/Lastre.app
 
       To open it at login (and now), use Homebrew's service instead of the
       app's own setting, so it keeps working after upgrades:
@@ -55,5 +61,6 @@ class Lastre < Formula
 
   test do
     assert_predicate prefix/"Lastre.app/Contents/MacOS/Lastre", :executable?
+    assert_predicate bin/"lastre-launcher", :executable?
   end
 end
