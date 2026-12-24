@@ -1,11 +1,16 @@
 class Lastre < Formula
   desc "Menu bar system monitor, developer disk cleaner and AI usage meter"
   homepage "https://github.com/xleon/Lastre"
-  url "https://github.com/xleon/Lastre/archive/refs/tags/v0.4.0.tar.gz"
+  url "https://github.com/xleon/Lastre/archive/refs/tags/v0.5.0.tar.gz"
   # url, sha256 and the bottle block are updated by the Release workflow in xleon/Lastre on every v* tag.
-  sha256 "c9b76cbb91cc5df4bef64d1f431ae4623685ed35777a8a6f469b20a05c99a417"
+  sha256 "ae2bd4fd3f5f3b226e7e5e804175a52543a5e8a1c457712093729360e814d7d4"
   license "MIT"
   head "https://github.com/xleon/Lastre.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/xleon/Lastre/releases/download/v0.5.0"
+    sha256 arm64_sequoia: "f5f2f914c21211ac56498d4d31ffef8b60264b5d51eddfee50a70546410e635a"
+  end
 
   # Only to build from source: the bottle needs no Xcode. The Command Line Tools are not enough, they
   # lack the SwiftUI macro plugins and xcstringstool.
