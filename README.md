@@ -12,6 +12,6 @@ A macOS menu bar app for developers: a system monitor, a cleaner for simulators,
 brew install xleon/tap/lastre
 ```
 
-Requires macOS 14 Sonoma or later. The formula builds the app from source on your Mac, so it needs Xcode 26 or later (the Command Line Tools alone aren't enough). `brew info lastre` shows how to add it to /Applications and open it at login.
+Requires macOS 15 Sequoia or later on Apple silicon. Homebrew downloads the app already built, so it doesn't need Xcode. `brew info lastre` shows how to add it to /Applications and open it at login.
 
-The Release workflow in xleon/Lastre points `Formula/lastre.rb` at each new `v*` tag (its `url` and `sha256`); any other change to the formula is made here by hand.
+The Release workflow in xleon/Lastre points `Formula/lastre.rb` at each new `v*` tag (its `url`, `sha256` and bottle); any other change to the formula is made here by hand.
