@@ -29,8 +29,8 @@ class Lastre < Formula
     bin.install "scripts/lastre-launcher"
   end
 
-  # Open at login through launchd with the stable opt path: the app's own login item would point at
-  # the versioned Cellar path, which `brew upgrade` removes.
+  # Open at login through launchd with the stable opt path: a login item would point at the versioned
+  # Cellar path, which `brew upgrade` removes.
   service do
     run [opt_prefix/"Lastre.app/Contents/MacOS/Lastre"]
     process_type :interactive
@@ -51,9 +51,12 @@ class Lastre < Formula
       it stops working after an upgrade.
         rm /Applications/Lastre.app
 
-      To open it at login (and now), use Homebrew's service instead of the
-      app's own setting, so it keeps working after upgrades:
+      To open it at login (and now), use Homebrew's service, which keeps
+      working after upgrades:
         brew services start lastre
+
+      After an upgrade, restart it to run the new version:
+        brew services restart lastre
 
       To open it once:
         open #{opt_prefix}/Lastre.app
